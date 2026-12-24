@@ -1,0 +1,43 @@
+.TH ELXTOOLS 1
+.SH NAME
+elxtools - HP 200LX firmware status and hardware controls
+.SH SYNOPSIS
+.nf
+elxstat [battery]
+elxbat [--text]
+elxctl status
+elxctl --dry-run contrast 16
+elxdash [--demo]
+.fi
+.SH DESCRIPTION
+Firmware-aware ELKS tools for genuine supported HP 200LX hardware.
+Requires readable /dev/kmem, normally root.
+Graphics tools require the local text console.
+Use each command's --help for its full options.
+.SH COMMANDS
+.TP
+.B elxstat
+Read firmware/system status; battery reports battery and external power.
+.TP
+.B elxbat
+Display main and backup voltage gauges. --text prints a text report.
+.TP
+.B elxctl
+Read or explicitly change hardware settings. --dry-run previews a change.
+.TP
+.B elxdash
+Interactive gauges and hardware controls. --demo uses synthetic values.
+Tab selects; Left/Right or -/+ adjusts; R rereads; Q/Esc exits.
+B opens the Battery menu.
+.SH HARDWARE
+Controls include contrast, volume, text zoom, annunciators and firmware timeout.
+Firmware timeout differs from the ELKS sleep policy.
+Battery volts are cached BIOS values; they do not report remaining capacity.
+Opening or installing the dashboard does not enable charging.
+Experimental NiCd tests require --charge-test and confirmation.
+Never use the experimental test with other cell types.
+The supervisor can survive dashboard exit; reopen B and select Stop test.
+Read the project's battery guide before opting in.
+Do not run hardware controls on a generic PC or Amstrad PPC.
+.SH PROJECT
+https://github.com/l00nix/HP-200LX-elx-suite

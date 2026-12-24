@@ -55,7 +55,7 @@ elxdash --version
 ```
 
 The `elxtools` package installs `/bin/elxstat`, `/bin/elxbat`, `/bin/elxctl`,
-`/bin/elxdash` and license/usage files under `/lib/elxtools`. All installed names
+`/bin/elxdash` and license files under `/lib/elxtools` and `/lib/man1/elxtools.1`. All installed names
 fit DOS/FAT 8.3. It does not install Cmdr, scrcap, DOS LXdash, a kernel, startup
 scripts or automatic charging settings. `ept remove elxtools` removes the package's files.
 If you already copied these executables manually, preserve those copies before
@@ -198,3 +198,9 @@ Project code: [GPL-2.0-or-later](LICENSE). The reused font has its own
 [license](docs/FONT-LICENSE).
 No HP ROM dump, DOS system files, original BATG/CXCTL/GEMCAP code or credentials
 are included.
+
+## Installed manual
+
+Use `man elxtools` on ELKS. On smaller images, `more /lib/man1/elxtools.1` reads the uncompressed source.
+
+EPT package 0.2.2 is a documentation-only revision with the existing executable version and man pages.
